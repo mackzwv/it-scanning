@@ -1,0 +1,1 @@
+ITSCAN.loaded("entity","technologies/yugabytedb",{"id":"technologies/yugabytedb","stories":[{"t":"Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents","u":"https://arxiv.org/abs/2612.45476","d":"2026-12-31","s":["arxiv_cs_ai","arxiv_cs_db","arxiv_cs_dc"],"k":"p","dom":["dbms","ai_core","distributed_cloud"]}],"reports":[]});
